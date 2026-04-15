@@ -106,9 +106,6 @@ This mimics what would run inside an industrial DCS (Distributed Control System)
 
 ---
 
-## Motivation
-
-This project was developed as part of preparation for IIT Delhi SRFP 2026, in the area of machine learning for process systems engineering — specifically fault detection, process monitoring, and data-driven process modelling.
 
 ---
 

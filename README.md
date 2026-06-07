@@ -1,4 +1,4 @@
-# 🏭 CSTR Fault Detection: Real-Time Machine Learning DCS
+#  CSTR Fault Detection: Real-Time Machine Learning DCS
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-0.24%2B-orange?logo=scikit-learn&logoColor=white)
@@ -19,7 +19,7 @@ This project functions as a simulated **Distributed Control System (DCS)**. It c
 
 ---
 
-## 🧪 First-Principles Engineering Model
+##  First-Principles Engineering Model
 
 Instead of relying on static, pre-existing lab data, the foundational dataset for this model was built entirely from scratch using core Chemical Engineering equations. 
 
@@ -36,7 +36,7 @@ $$k = A e^{\frac{-E_a}{RT}}$$
 
 Using these governing equations, a **900-point dataset** was generated to simulate three distinct operational states:
 
-| 🟢 State | ⚠️ Root Cause | 📊 Observable Sensor Effect |
+|  State |  Root Cause |  Observable Sensor Effect |
 | :--- | :--- | :--- |
 | **Normal Operations** | Baseline conditions | Flow and temperature remain perfectly stable. |
 | **Pump Failure** | Feed pump partially breaks | Flow rate ($F$) suddenly drops from ~1.0 to 0.1–0.3 L/min. |
@@ -44,11 +44,11 @@ Using these governing equations, a **900-point dataset** was generated to simula
 
 ---
 
-## 🧠 Machine Learning Architecture
+##  Machine Learning Architecture
 
 A **Random Forest Classifier** (an ensemble of 100 decision trees) was engineered to detect anomalies within the sensor data stream. The pipeline includes an 80/20 train/test split and utilizes `StandardScaler` for rigorous feature normalization.
 
-### 📈 Performance Metrics
+###  Performance Metrics
 **Overall Model Accuracy: 99.44%**
 
 | Condition | Samples | Precision | Recall | F1-Score |
@@ -57,7 +57,7 @@ A **Random Forest Classifier** (an ensemble of 100 decision trees) was engineere
 | **Pump Fault** | 200 | 1.00 | 0.97 | 0.99 |
 | **Cooling Fault** | 200 | 1.00 | 1.00 | 1.00 |
 
-### 🔍 Feature Importance Analysis
+###  Feature Importance Analysis
 By dissecting the model's decision pathways, I identified the most critical sensors for the plant control room to monitor:
 1. **Exit Concentration ($C_a$):** 27.7%
 2. **Conversion ($X$):** 24.9%
@@ -65,7 +65,7 @@ By dissecting the model's decision pathways, I identified the most critical sens
 
 ---
 
-## ⏱️ Real-Time DCS Prediction Demo
+##  Real-Time DCS Prediction Demo
 
 To ensure practical industry application, the model is programmed to process live, randomized sensor readings and output real-time condition predictions with confidence intervals—exactly how it would appear on a control room dashboard.
 
